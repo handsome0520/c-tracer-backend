@@ -1,5 +1,9 @@
 # c-tracer-backend
-在workspace裡面的main.py執行uvicorn main:app --host 0.0.0.0 --port 8000 --reload
+在workspace裡面的main.py執行 sudo apt update && sudo apt install -y gcc gdb
+
+pip install fastapi uvicorn pygdbmi
+
+uvicorn main:app --host 0.0.0.0 --port 8000 --reload
 
 點擊port裡面的forward address網頁切到/docs 然後點擊右上角的try it on 並貼上
 
